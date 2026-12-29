@@ -6,3 +6,4 @@ jinja2==2.10.1
 django==2.0.0
 company-metrics==0.1.5
 Pillow==8.0.0
+cryptography==2.0
